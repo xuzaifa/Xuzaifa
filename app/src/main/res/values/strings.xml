@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">Heart Tasbih</string>
+    <string name="app_subtitle">Liquid Glass Dhikr</string>
+    <string name="select_dhikr_label">Select Dhikr</string>
+    <string name="target_label">Target:</string>
+    <string name="target_open">∞ Open</string>
+    <string name="rounds_label">Rounds</string>
+    <string name="total_today_label">Total Today</string>
+    <string name="tap_heart_hint">Tap the heart to count</string>
+    <string name="heart_purified_hint">Heart illuminated — tap to begin next round</string>
+    <string name="undo_button">Undo</string>
+    <string name="reset_round_button">Reset</string>
+    <string name="reset_today_button">Reset Day</string>
+    <string name="edit_custom_button">Edit Dhikr</string>
+    <string name="custom_dhikr_title">Custom Dhikr</string>
+    <string name="custom_arabic_label">Arabic Text (Optional)</string>
+    <string name="custom_translit_label">Dhikr / Transliteration</string>
+    <string name="custom_meaning_label">Meaning or Intention</string>
+    <string name="save_action">Save</string>
+    <string name="cancel_action">Cancel</string>
+    <string name="reset_confirm_title">Reset Current Count?</string>
+    <string name="reset_confirm_message">This will empty the current heart vessel back to zero. Your rounds and daily total stay intact.</string>
+    <string name="reset_today_confirm_title">Reset Today\'s Progress?</string>
+    <string name="reset_today_confirm_message">This will clear the current count, completed rounds, and today\'s total back to zero.</string>
+    <string name="confirm_reset_action">Reset</string>
+    <string name="cd_toggle_sound">Toggle sound feedback</string>
+    <string name="cd_toggle_vibration">Toggle haptic feedback</string>
+    <string name="cd_toggle_theme">Toggle dark or light theme</string>
+    <string name="cd_tap_heart">Tap heart vessel to count dhikr</string>
+    <string name="cd_app_emblem">Heart Tasbih emblem</string>
+    <string name="cd_undo">Subtract one count</string>
+    <string name="cd_reset">Reset current round</string>
+</resources>

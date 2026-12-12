@@ -1,0 +1,6 @@
+{
+  "name": "Heart Tasbih",
+  "description": "Mindful liquid-glass digital tasbih and dhikr counter featuring an animated anatomical heart vessel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
